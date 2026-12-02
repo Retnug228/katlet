@@ -55,6 +55,10 @@
     <dataPath xsi:type="form:DataPath">
       <segments>Планировщик</segments>
     </dataPath>
+    <handlers>
+      <event>BeforeCreate</event>
+      <name>ПланировщикПередСозданием</name>
+    </handlers>
     <extendedTooltip>
       <name>ПланировщикРасширеннаяПодсказка</name>
       <id>42</id>
@@ -76,6 +80,10 @@
     <headerHorizontalAlign>Left</headerHorizontalAlign>
     <showInFooter>true</showInFooter>
     <extInfo xsi:type="form:PlannerFieldExtInfo">
+      <handlers>
+        <event>BeforeCreate</event>
+        <name>ПланировщикПередСозданием</name>
+      </handlers>
       <width>50</width>
       <autoMaxWidth>true</autoMaxWidth>
       <height>10</height>
