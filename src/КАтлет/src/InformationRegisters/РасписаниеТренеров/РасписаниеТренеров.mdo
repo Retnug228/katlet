@@ -16,6 +16,7 @@
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.РасписаниеТренеров.Form.ФормаЗаписи</defaultRecordForm>
   <defaultListForm>InformationRegister.РасписаниеТренеров.Form.ФормаСписка</defaultListForm>
   <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
   <mainFilterOnPeriod>true</mainFilterOnPeriod>
@@ -124,6 +125,15 @@
     <fillValue xsi:type="core:UndefinedValue"/>
     <mainFilter>true</mainFilter>
   </dimensions>
+  <forms uuid="8a94c286-c0ac-4b12-aadb-bd0988c6df11">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <forms uuid="5365bdd7-ccbf-4312-953c-b8ac49a87b9a">
     <name>ФормаСписка</name>
     <synonym>
