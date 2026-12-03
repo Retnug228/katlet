@@ -44,6 +44,76 @@
       <textEdit>true</textEdit>
     </extInfo>
   </items>
+  <items xsi:type="form:FormGroup">
+    <name>Группа1</name>
+    <id>45</id>
+    <items xsi:type="form:Button">
+      <name>ОчиститьРасписаниеЗаДень</name>
+      <id>43</id>
+      <title>
+        <key>ru</key>
+        <value>Очистить расписание</value>
+      </title>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <type>UsualButton</type>
+      <commandName>Form.Command.ОчиститьРасписаниеЗаДень</commandName>
+      <representation>Auto</representation>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <placementArea>UserCmds</placementArea>
+      <representationInContextMenu>Auto</representationInContextMenu>
+    </items>
+    <items xsi:type="form:Button">
+      <name>УдалитьВыбраннуюЗапись</name>
+      <id>44</id>
+      <title>
+        <key>ru</key>
+        <value>Удалить выбранную запись</value>
+      </title>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <type>UsualButton</type>
+      <commandName>Form.Command.УдалитьВыбраннуюЗапись</commandName>
+      <representation>Auto</representation>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <placementArea>UserCmds</placementArea>
+      <representationInContextMenu>Auto</representationInContextMenu>
+    </items>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <extendedTooltip>
+      <name>Группа1РасширеннаяПодсказка</name>
+      <id>46</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>HorizontalIfPossible</group>
+      <behavior>Auto</behavior>
+      <representation>WeakSeparation</representation>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <showTitle>true</showTitle>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
   <items xsi:type="form:FormField">
     <name>Планировщик</name>
     <id>40</id>
@@ -84,6 +154,14 @@
     <headerHorizontalAlign>Left</headerHorizontalAlign>
     <showInFooter>true</showInFooter>
     <extInfo xsi:type="form:PlannerFieldExtInfo">
+      <handlers>
+        <event>InsideDragCheck</event>
+        <name>ПланировщикПроверкаПеретаскиванияВнутри</name>
+      </handlers>
+      <handlers>
+        <event>OnEditEnd</event>
+        <name>ПланировщикПриОкончанииРедактирования</name>
+      </handlers>
       <handlers>
         <event>BeforeCreate</event>
         <name>ПланировщикПередСозданием</name>
@@ -174,6 +252,40 @@
     </edit>
     <extInfo xsi:type="form:PlannerExtInfo"/>
   </attributes>
+  <formCommands>
+    <name>ОчиститьРасписаниеЗаДень</name>
+    <title>
+      <key>ru</key>
+      <value>Очистить расписание за день</value>
+    </title>
+    <id>1</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ОчиститьРасписаниеЗаДень</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <formCommands>
+    <name>УдалитьВыбраннуюЗапись</name>
+    <title>
+      <key>ru</key>
+      <value>Удалить выбранную запись</value>
+    </title>
+    <id>2</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>УдалитьВыбраннуюЗапись</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
   <commandInterface>
     <navigationPanel/>
     <commandBar/>
